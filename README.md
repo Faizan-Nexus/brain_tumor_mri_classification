@@ -132,13 +132,6 @@ brain-tumor-mri-classification/
 ├── .gitignore
 ├── notebooks/
 │   └── brain_tumor_mri_finetune.ipynb   full pipeline, sections 1-13
-├── results/
-│   ├── test_metrics.csv                 overall test metrics
-│   ├── per_class_metrics.csv            TP, FP, FN, TN, precision, recall, specificity, F1, AUC
-│   ├── classification_report.csv        precision, recall, F1 and support per class
-│   ├── config.csv                       every setting used in the run
-│   ├── test_predictions.csv             path, true and predicted class, confidence, probabilities (991 rows)
-│   └── figures/                         the four figures listed above
 └── report/
     └── Brain_Tumour_MRI_Report.docx     full project report
 ```
