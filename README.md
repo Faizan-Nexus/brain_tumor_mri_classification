@@ -132,8 +132,7 @@ brain-tumor-mri-classification/
 ├── .gitignore
 ├── notebooks/
 │   └── brain_tumor_mri_finetune.ipynb   full pipeline, sections 1-13
-└── report/
-    └── Brain_Tumour_MRI_Report.docx     full project report
+└── Brain_Tumour_MRI_Report.docx     full project report
 ```
 
 ---
